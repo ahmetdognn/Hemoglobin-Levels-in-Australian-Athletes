@@ -3,6 +3,7 @@
 **Relationships with blood measurements, body characteristics, sex and sport**
 
 Term project for STAT 411 (Statistical Data Mining), Fall 2026.
+Ahmet Doğan
 
 The project uses data on 202 athletes from the Australian Institute of Sport (AIS). It studies how far their hemoglobin concentration can be explained and predicted from their blood measurements, body characteristics, sex and sport.
 
