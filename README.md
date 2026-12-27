@@ -7,8 +7,6 @@ Ahmet Doğan
 
 The project uses data on 202 athletes from the Australian Institute of Sport (AIS). It studies how far their hemoglobin concentration can be explained and predicted from their blood measurements, body characteristics, sex and sport.
 
-![Test error of all models](figures/fig_test_comparison.png)
-
 ## Questions and results
 
 | Question | Result |
@@ -44,13 +42,6 @@ jupyter notebook Stat_411_Project.ipynb
 ```
 
 Then run all cells from top to bottom. The full run takes a few minutes. On Google Colab, upload the folder to Drive and run these lines in a new cell first (change the path if your folder has another name):
-
-```python
-from google.colab import drive
-drive.mount("/content/drive")
-%cd /content/drive/MyDrive/411_Project_EN
-!pip install umap-learn
-```
 
 All random steps use the seed 411. The UMAP results in Step 5C can still differ slightly between computers, because they depend on the type of processor. The saved outputs correspond to a Google Colab machine.
 
